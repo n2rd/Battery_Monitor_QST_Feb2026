@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../mon"
+		},
+		{
+			"name": "bat",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
